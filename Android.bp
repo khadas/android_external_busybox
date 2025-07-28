@@ -1,0 +1,16 @@
+cc_prebuilt_binary {
+    name: "busybox",
+    compile_multilib: "first",
+
+    arch: {
+        arm64: {
+            srcs: ["arm64/busybox"],
+        },
+        arm: {
+            srcs: ["arm/busybox"],
+        },
+    },
+
+    check_elf_files: false,
+}
+
